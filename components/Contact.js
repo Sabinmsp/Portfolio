@@ -42,7 +42,7 @@ export default function Contact() {
               </div>
                               <div>
                   <h3 className="font-bold text-lg">Email</h3>
-                  <p className="text-gray-300">sabinmsp.dev@gmail.com</p>
+                  <p className="text-gray-300">sabinmsp@gmail.com</p>
                   <p className="text-xs text-gray-500 mt-1">Response time: Within 24 hours</p>
                 </div>
             </div>

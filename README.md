@@ -146,7 +146,7 @@ This project is open source and available under the [MIT License](LICENSE).
 ## Contact
 
 - **Portfolio:** [Deploy to see live version]
-- **Email:** sabinmsp.dev@gmail.com
+- **Email:** sabinmsp@gmail.com
 - **LinkedIn:** [https://www.linkedin.com/in/sabin-man-singh-pradhan-a26028307/](https://www.linkedin.com/in/sabin-man-singh-pradhan-a26028307/)
 - **GitHub:** [https://github.com/Sabinmsp/sabinmsp](https://github.com/Sabinmsp/sabinmsp)
 

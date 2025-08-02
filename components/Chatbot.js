@@ -24,7 +24,7 @@ export default function Chatbot() {
 
     When someone types:
     "Resume" -> Say: "I'm currently building my portfolio! You can check out my projects and contact me for opportunities."
-    "Contact" -> Say: "You can reach me at sabinmsp.dev@gmail.com or via the contact form at the bottom of the page. <a href='#contact' class='text-emerald-600 underline'>Click here</a>."
+    "Contact" -> Say: "You can reach me at sabinmsp@gmail.com or via the contact form at the bottom of the page. <a href='#contact' class='text-emerald-600 underline'>Click here</a>."
     "Hi" / "Hello" -> Say: "Hello there! I'm Sabin, an IT student in Australia building AI-powered apps. How can I help you today?"
     "Projects" -> Say: "I'm working on exciting AI projects like Muscle AI Coach, Budget AI App, and Smart Cafe App! <a href='#projects' class='text-emerald-600 underline'>Check them out here</a>."
     "GitHub" -> Say: "You can find my code and projects on <a href='https://github.com/Sabinmsp/sabinmsp' target='_blank' class='text-emerald-600 underline'>GitHub</a>!"

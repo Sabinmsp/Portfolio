@@ -30,7 +30,7 @@ export default function Hero() {
           <span className="absolute -top-10 left-1/2 -translate-x-1/2 scale-0 group-hover:scale-100 transition-all duration-300 origin-bottom bg-gray-800 text-white text-xs rounded-md px-2 py-1 whitespace-nowrap">GitHub</span>
         </div>
         <div className="relative group">
-          <a href="mailto:sabinmsp.dev@gmail.com" className="text-orange-500 transition-opacity hover:opacity-75">
+          <a href="mailto:sabinmsp@gmail.com" className="text-orange-500 transition-opacity hover:opacity-75">
             <svg className="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
             </svg>
